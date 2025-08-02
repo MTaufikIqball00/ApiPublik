@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Margins & Paddings -->
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_large">20dp</dimen>
+    <dimen name="margin_xl">24dp</dimen>
+    <dimen name="margin_xxl">32dp</dimen>
+
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">20dp</dimen>
+
+    <!-- Card Properties -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_stroke_width">1dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_medium">14sp</dimen>
+    <dimen name="text_size_large">16sp</dimen>
+    <dimen name="text_size_xl">18sp</dimen>
+    <dimen name="text_size_xxl">20sp</dimen>
+    <dimen name="text_size_hero_name">26sp</dimen>
+    <dimen name="text_size_section_title">20sp</dimen>
+
+    <!-- Component Sizes -->
+    <dimen name="progress_bar_height">8dp</dimen>
+    <dimen name="progress_bar_corner_radius">4dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="fab_margin">24dp</dimen>
+
+    <!-- AppBar -->
+    <dimen name="appbar_height">380dp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="collapsing_toolbar_scrim_animation_duration">300</dimen>
+
+    <!-- Publisher Badge -->
+    <dimen name="publisher_badge_corner_radius">12dp</dimen>
+    <dimen name="publisher_badge_padding_horizontal">12dp</dimen>
+    <dimen name="publisher_badge_padding_vertical">6dp</dimen>
+</resources>

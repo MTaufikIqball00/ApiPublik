@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#BBDEFB</color>
+
+    <!-- Background Colors -->
+    <color name="background_primary">#F8FAFC</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_hero_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A202C</color>
+    <color name="text_secondary">#718096</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Card & UI Colors -->
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="fab_background">#FF4081</color>
+
+    <!-- Publisher Colors -->
+    <color name="publisher_dc">#0078F0</color>
+    <color name="publisher_marvel">#ED1D24</color>
+
+    <!-- Power Stats Colors -->
+    <color name="stat_intelligence">#9C88FF</color>
+    <color name="stat_strength">#FF6B6B</color>
+    <color name="stat_speed">#4ECDC4</color>
+    <color name="stat_durability">#45B7D1</color>
+    <color name="stat_power">#FFA726</color>
+    <color name="stat_combat">#66BB6A</color>
+
+    <!-- Progress Track -->
+    <color name="progress_track">#F1F5F9</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#00000000</color>
+    <color name="gradient_middle">#33000000</color>
+    <color name="gradient_end">#80000000</color>
+</resources>

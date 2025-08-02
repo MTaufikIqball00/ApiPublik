@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Superhero Database</string>
+
+    <!-- Section Titles -->
+    <string name="power_statistics">Power Statistics</string>
+    <string name="physical_appearance">Physical Appearance</string>
+
+    <!-- Power Stats -->
+    <string name="intelligence">Intelligence</string>
+    <string name="strength">Strength</string>
+    <string name="speed">Speed</string>
+    <string name="durability">Durability</string>
+    <string name="power">Power</string>
+    <string name="combat">Combat</string>
+
+    <!-- Appearance -->
+    <string name="gender">Gender</string>
+    <string name="race">Race</string>
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+
+    <!-- Gender Values -->
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="unknown_gender">Unknown</string>
+
+    <!-- Common Values -->
+    <string name="unknown">Unknown</string>
+    <string name="not_available">N/A</string>
+
+    <!-- Publishers -->
+    <string name="dc_comics">DC Comics</string>
+    <string name="marvel_comics">Marvel Comics</string>
+    <string name="image_comics">Image Comics</string>
+    <string name="dark_horse_comics">Dark Horse Comics</string>
+
+    <!-- Actions -->
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+
+    <!-- Content Descriptions -->
+    <string name="superhero_image">Superhero image</string>
+    <string name="favorite_button">Favorite button</string>
+    <string name="back_button">Back button</string>
+    <string name="powerstats_icon">Power statistics icon</string>
+    <string name="appearance_icon">Appearance icon</string>
+
+    <!-- Format Strings -->
+    <string name="stat_format">%1$s: %2$d</string>
+    <string name="height_cm_format">%1$d cm</string>
+    <string name="height_ft_format">%1$s ft</string>
+    <string name="weight_kg_format">%1$d kg</string>
+    <string name="weight_lb_format">%1$d lb</string>
+
+    <!-- Error Messages -->
+    <string name="error_loading_data">Error loading superhero data</string>
+    <string name="error_no_internet">No internet connection</string>
+    <string name="retry">Retry</string>
+</resources>
